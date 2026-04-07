@@ -1,0 +1,12 @@
+.agent-rank-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-full);
+  background: var(--gray-100);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--gray-600);
+}

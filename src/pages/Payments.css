@@ -1,0 +1,58 @@
+.method-badge {
+  display: inline-flex;
+  padding: 0.125rem 0.625rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border-radius: var(--radius-full);
+}
+
+.gateway-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-4);
+}
+
+.gateway-card {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius-lg);
+  transition: all var(--transition-fast);
+}
+
+.gateway-card:hover {
+  border-color: var(--primary-300);
+  background: var(--primary-50);
+}
+
+.gateway-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, var(--primary-100), var(--primary-200));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  color: var(--primary-700);
+  font-size: 1.125rem;
+  flex-shrink: 0;
+}
+
+.gateway-card button {
+  margin-left: auto;
+}
+
+@media (max-width: 1024px) {
+  .gateway-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .gateway-grid {
+    grid-template-columns: 1fr;
+  }
+}
